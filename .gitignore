@@ -1,0 +1,9 @@
+# 用户个性化出稿模板：首次用 init-template 从 sample 生成，不入库
+config/
+
+# Python 运行时产物
+__pycache__/
+*.py[cod]
+
+# 本机杂项
+.DS_Store
